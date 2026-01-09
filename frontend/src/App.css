@@ -1,0 +1,53 @@
+.app {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff6b6b, #4ecdc4, #45b7d1, #f9ca24);
+  min-height: 100vh;
+  color: white;
+}
+.header {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+}
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+}
+.nav button {
+  background: #ff4757;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.nav button:hover { background: #ff3742; }
+.main {
+  padding: 20px;
+}
+.restaurant-card, .menu-item {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.menu-item button, .cart button, .booking button {
+  background: #2ed573;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.menu-item button:hover, .cart button:hover, .booking button:hover { background: #26a65b; }
+input {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+  width: 100%;
+  border-radius: 5px;
+  border: none;
+}
